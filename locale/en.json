@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Orchestrator",
+    "description": "Dual-model orchestration for DeepSeek Harness: pair a top-tier Orchestrator model (planning, design decisions, review) with a faster, cheaper Executor model (searches, edits, builds, tests) via live in-chat handoffs or isolated subagent execution.",
+    "detail": "docs/DETAIL.md"
+  }
+}

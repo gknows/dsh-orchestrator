@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "双模型编排 Orchestrator",
+    "description": "为 DeepSeek Harness 提供双模型动态编排模式：更强的大模型负责规划、设计决策与结果审查，更快更省的执行模型负责搜索、编辑、构建与测试；支持在模型菜单按对话启停/覆盖编排模型，以及同对话动态切模型与独立子 Agent 两种策略。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

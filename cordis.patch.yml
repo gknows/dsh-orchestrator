@@ -1,0 +1,14 @@
+- insert:
+    - id: orchestrator
+      name: 'dsh-orchestrator'
+      config:
+        strategy: switch
+        orchestratorProvider: ''
+        orchestratorModel: ''
+        orchestratorReasoningEffort: ''
+        executorProvider: ''
+        executorModel: ''
+        executorReasoningEffort: ''
+        maxHandoffsPerTurn: 6
+        executorTimeoutSeconds: 600
+        returnToPlannerOnNewTurn: true

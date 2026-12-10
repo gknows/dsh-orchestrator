@@ -1,0 +1,61 @@
+{
+  "name": "dsh-orchestrator",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "gknows <gknows@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gknows/dsh-orchestrator.git"
+  },
+  "homepage": "https://github.com/gknows/dsh-orchestrator#readme",
+  "bugs": {
+    "url": "https://github.com/gknows/dsh-orchestrator/issues"
+  },
+  "description": "DeepSeek Harness 的双模型动态编排插件（Orchestrator 模式）：更强的大模型负责规划、设计决策与审查，更快更省的执行模型负责搜索、编辑、构建与测试，支持单对话内双向交接与独立子 Agent 两种策略。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "orchestrator",
+    "planner",
+    "executor",
+    "multi-model"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "skill.md",
+    "locale/",
+    "docs/",
+    "README.md",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
